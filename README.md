@@ -1,7 +1,8 @@
 # Weather App
 
 This is a simple web-based Weather Application that allows users to retrieve current weather conditions for a specified city.
-
+## Live Demo
+https://navileo.github.io/weather-app/
 ## Features
 
 -   Search for weather by city name.
